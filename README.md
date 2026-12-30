@@ -31,7 +31,7 @@
 | `role` | CS Co-op '29, Toronto Metropolitan University |
 | `title` | VP of Technology, TMU BYTE |
 | `team` | 13 engineers across backend, frontend, AI |
-| `next` | Software Engineer, EY Digital Engineering |
+| `next` | Software Engineer, Manulife & EY Digital Engineering |
 | `focus` | AI infrastructure, developer tooling, fintech |
 
 </details>
